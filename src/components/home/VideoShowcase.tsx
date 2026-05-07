@@ -1,20 +1,28 @@
 "use client";
 
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Play, VolumeX, Volume2, X, Maximize2, Calendar } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Link } from 'react-router-dom';
 
-const VideoShowcase = () => {
+const VideoShowcase: React.FC = () => {
   const [activeVideo, setActiveVideo] = useState<number | null>(null);
   const [isMuted, setIsMuted] = useState(true);
   const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
+  
+  // Auto-play the first video when component mounts
+  useEffect(() => {
+    if (videoRefs.current[0]) {
+      videoRefs.current[0].play();
+      videoRefs.current[0].muted = true;
+    }
+  }, []);
 
   const videos = [
     {
       id: 1,
-      title: "Senako Clinic Tour",
+      title: "Senako Clinic Tour (Most Popular)",
       description: "Walk through our Addis Ababa specialty dental clinic, see our modern equipment and welcoming patient spaces",
       url: "/src/assets/videos/clinic-tour.mp4",
       thumbnail: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=400",
@@ -47,7 +55,6 @@ const VideoShowcase = () => {
       videoRefs.current[index]?.pause();
     } else {
       setActiveVideo(index);
-      // Small delay to let modal render before playing
       setTimeout(() => videoRefs.current[index]?.play(), 100);
     }
   };
@@ -195,7 +202,7 @@ const VideoShowcase = () => {
 
         <div className="text-center mt-12 space-y-4">
           <p className="text-slate-600 text-sm">
-            Click any video to play. All videos are optimized for fast streaming in Ethiopia.
+            Our featured video plays automatically (muted) when you scroll to this section. Click any video to play with sound.
           </p>
           <Button asChild variant="outline" className="rounded-full border-teal-200 text-teal-600 hover:bg-teal-50">
             <Link to="/booking" className="flex items-center gap-2">
