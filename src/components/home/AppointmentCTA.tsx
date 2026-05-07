@@ -1,29 +1,48 @@
 "use client";
 
 import React from 'react';
-import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
-import { Calendar, Phone, User, Mail, MessageSquare } from 'lucide-react';
+import { Phone, User, ShieldCheck, CheckCircle2 } from 'lucide-react';
 import { showSuccess } from '@/utils/toast';
 
 const AppointmentCTA = () => {
-  const bookingEmail = "senakodental@gmail.com";
-
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     showSuccess("Appointment request sent to specialist!");
   };
 
   return (
-    <section className="py-24 bg-white">
+    <section className="py-24 bg-slate-50">
       <div className="container mx-auto px-4 md:px-6">
         <div className="bg-slate-900 rounded-[40px] overflow-hidden shadow-2xl flex flex-col lg:flex-row">
-          {/* ... existing sidebar content ... */}
+          {/* Sidebar Info */}
+          <div className="lg:w-1/3 bg-slate-900 p-10 text-white">
+            <div className="mb-10">
+              <div className="flex items-center gap-3 mb-6">
+                <div className="w-10 h-10 rounded-xl bg-teal-600 flex items-center justify-center">
+                  <ShieldCheck size={20} />
+                </div>
+                <span className="font-bold">Quick Booking</span>
+              </div>
+              <h3 className="text-xl font-bold mb-4">Fast Track Your Appointment</h3>
+              <p className="text-slate-400 text-sm mb-6">Fill out the form and our specialist will contact you within 15 minutes during working hours.</p>
+              <ul className="space-y-4 text-slate-400 text-sm">
+                <li className="flex gap-3">
+                  <CheckCircle2 size={16} className="text-teal-400 shrink-0" />
+                  Verified by Senako Dental
+                </li>
+                <li className="flex gap-3">
+                  <CheckCircle2 size={16} className="text-teal-400 shrink-0" />
+                  Priority response
+                </li>
+              </ul>
+            </div>
+          </div>
 
           {/* Form Area */}
-          <div className="md:w-2/3 p-10 md:p-16">
+          <div className="lg:w-2/3 p-10 md:p-16 bg-white">
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="space-y-2">
@@ -45,10 +64,10 @@ const AppointmentCTA = () => {
               <div className="space-y-2">
                 <label className="text-sm font-medium text-slate-700">Service Needed</label>
                 <Select>
-                  <SelectTrigger className="bg-slate-900 border-slate-700 text-white h-12 rounded-xl">
+                  <SelectTrigger className="h-12 rounded-xl border-slate-200">
                     <SelectValue placeholder="Select a service" />
                   </SelectTrigger>
-                  <SelectContent className="bg-slate-900 border-slate-700 text-white">
+                  <SelectContent>
                     <SelectItem value="whitening">Teeth Whitening</SelectItem>
                     <SelectItem value="implants">Dental Implants</SelectItem>
                     <SelectItem value="checkup">General Checkup</SelectItem>
@@ -57,15 +76,14 @@ const AppointmentCTA = () => {
                 </Select>
               </div>
 
-              {/* Refined button */}
               <Button
                 type="submit"
-                className="w-full bg-teal-600 hover:bg-teal-700 text-white rounded-full px-8 py-6 h-auto text-lg font-bold shadow-xl shadow-teal-100 transition-transform duration-200 ease-out transform hover:scale-105"
+                className="w-full bg-teal-600 hover:bg-teal-700 text-white rounded-full px-8 py-6 h-auto text-lg font-bold shadow-xl shadow-teal-100 hover:scale-105 transition-transform"
               >
                 Get Specialist Dr
               </Button>
 
-              <p className="text-center text-slate-500 text-sm">Fast response within 15 minutes during working hours.</p>
+              <p className="text-center text-slate-500 text-sm">Fast response within 15 minutes during working hours.</p>
             </form>
           </div>
         </div>
