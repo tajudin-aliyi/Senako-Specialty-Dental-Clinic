@@ -8,7 +8,7 @@ import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { Link } from 'react-router-dom';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
-import { CheckCircle2, ArrowRight } from 'lucide-react';
+import { CheckCircle2, ArrowRight, CreditCard, ShieldCheck, Wallet } from 'lucide-react';
 
 const Services = () => {
   const services = [
@@ -66,7 +66,7 @@ const Services = () => {
             </p>
           </div>
 
-          <div className="space-y-32">
+          <div className="space-y-32 mb-32">
             {services.map((service, index) => (
               <div key={service.id} className={`flex flex-col lg:items-center gap-16 ${index % 2 === 1 ? 'lg:flex-row-reverse' : 'lg:flex-row'}`}>
                 <motion.div 
@@ -128,6 +128,37 @@ const Services = () => {
               </div>
             ))}
           </div>
+
+          {/* Pricing & Insurance Section */}
+          <section className="bg-slate-50 rounded-[40px] p-10 md:p-20">
+            <div className="text-center max-w-3xl mx-auto mb-16">
+              <h2 className="text-3xl font-bold text-slate-900 mb-6">Transparent Pricing & Insurance</h2>
+              <p className="text-slate-600">We believe in honest, upfront pricing with no hidden fees. We work with most major insurance providers to maximize your benefits.</p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100">
+                <div className="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center mb-6">
+                  <ShieldCheck size={24} />
+                </div>
+                <h4 className="font-bold text-slate-900 mb-4">Insurance Accepted</h4>
+                <p className="text-slate-600 text-sm leading-relaxed">We accept all major PPO insurance plans. Our team handles all the paperwork for you.</p>
+              </div>
+              <div className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100">
+                <div className="w-12 h-12 rounded-2xl bg-teal-50 text-teal-600 flex items-center justify-center mb-6">
+                  <Wallet size={24} />
+                </div>
+                <h4 className="font-bold text-slate-900 mb-4">Flexible Financing</h4>
+                <p className="text-slate-600 text-sm leading-relaxed">0% interest payment plans available through CareCredit and Sunbit for larger treatments.</p>
+              </div>
+              <div className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100">
+                <div className="w-12 h-12 rounded-2xl bg-purple-50 text-purple-600 flex items-center justify-center mb-6">
+                  <CreditCard size={24} />
+                </div>
+                <h4 className="font-bold text-slate-900 mb-4">Membership Plan</h4>
+                <p className="text-slate-600 text-sm leading-relaxed">No insurance? Join our in-house membership plan for significant savings on all services.</p>
+              </div>
+            </div>
+          </section>
         </div>
       </main>
       <Footer />

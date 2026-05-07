@@ -9,6 +9,8 @@ import ServicesPreview from '@/components/home/ServicesPreview';
 import BeforeAfter from '@/components/home/BeforeAfter';
 import Testimonials from '@/components/home/Testimonials';
 import AppointmentCTA from '@/components/home/AppointmentCTA';
+import SmileAssessment from '@/components/home/SmileAssessment';
+import BlogPreview from '@/components/home/BlogPreview';
 import FloatingWhatsApp from '@/components/ui/FloatingWhatsApp';
 import { MapPin, Clock, Phone } from 'lucide-react';
 
@@ -21,6 +23,7 @@ const Index = () => {
         <TrustIndicators />
         <ServicesPreview />
         <BeforeAfter />
+        <SmileAssessment />
         <Testimonials />
         
         {/* Why Choose Us Section */}
@@ -60,6 +63,7 @@ const Index = () => {
           </div>
         </section>
 
+        <BlogPreview />
         <AppointmentCTA />
 
         {/* Location Section */}
