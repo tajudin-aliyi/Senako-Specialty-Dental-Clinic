@@ -5,7 +5,7 @@ import { motion } from 'framer-motion';
 import BeforeAfterSlider from '@/components/ui/BeforeAfterSlider';
 import { Sparkles, CheckCircle2 } from 'lucide-react';
 
-// Ethiopian-looking patient transformation cases (replace with real clinic photos when available)
+// Ethiopian-looking patient transformation cases
 const beforeAfterCases = [
   {
     before: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=800",
