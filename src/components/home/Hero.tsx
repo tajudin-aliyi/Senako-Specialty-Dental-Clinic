@@ -11,7 +11,6 @@ import {
   Star,
   Phone,
 } from "lucide-react";
-import ClinicLogo from "@/components/ui/ClinicLogo";
 
 const Hero = () => {
   return (
@@ -28,14 +27,13 @@ const Hero = () => {
 
       <div className="container mx-auto px-4 md:px-6 relative z-20">
         <div className="max-w-3xl">
-          {/* Logo + Tagline */}
+          {/* Tagline without logo */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="flex items-center gap-3 mb-6"
+            className="mb-6"
           >
-            <ClinicLogo />
             <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-50 text-teal-700 text-sm font-bold border border-teal-100">
               Trusted Specialty Dental Care in Addis Ababa
             </span>
@@ -90,7 +88,7 @@ const Hero = () => {
             </Button>
           </motion.div>
 
-          {/* Rest of hero stays unchanged */}
+          {/* Patient ratings section unchanged */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
