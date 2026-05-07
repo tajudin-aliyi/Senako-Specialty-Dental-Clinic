@@ -57,10 +57,15 @@ const AppointmentCTA = () => {
                 </Select>
               </div>
 
-              <Button type="submit" className="w-full bg-teal-600 hover:bg-teal-700 text-white rounded-full px-8 py-6 h-auto text-lg font-bold shadow-xl shadow-teal-100">
+              {/* Refined button */}
+              <Button
+                type="submit"
+                className="w-full bg-teal-600 hover:bg-teal-700 text-white rounded-full px-8 py-6 h-auto text-lg font-bold shadow-xl shadow-teal-100 transition-transform duration-200 ease-out transform hover:scale-105"
+              >
                 Get Specialist Dr
               </Button>
-              <p className="text-center text-slate-500 text-sm">Fast response within 15 minutes during working hours.</p>
+
+              <p className="text-center text-slate-500 text-sm">Fast response within 15 minutes during working hours.</p>
             </form>
           </div>
         </div>
