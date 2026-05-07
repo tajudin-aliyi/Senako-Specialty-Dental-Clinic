@@ -5,7 +5,7 @@ import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import FloatingWhatsApp from '@/components/ui/FloatingWhatsApp';
 import { motion } from 'framer-motion';
-import { Shield, Heart, Award, Users } from 'lucide-react';
+import { Shield, Heart, Award, Users, Camera } from 'lucide-react';
 
 const About = () => {
   const team = [
@@ -27,6 +27,15 @@ const About = () => {
       image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&q=80&w=400",
       bio: "Passionate about creating perfect alignments using modern technology."
     }
+  ];
+
+  const gallery = [
+    "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=800",
+    "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800",
+    "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&q=80&w=800",
+    "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&q=80&w=800",
+    "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=800",
+    "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&q=80&w=800"
   ];
 
   return (
@@ -79,27 +88,33 @@ const About = () => {
           </div>
         </section>
 
-        {/* Values Section */}
-        <section className="bg-slate-50 py-24 mb-24">
+        {/* Gallery Section */}
+        <section className="py-24 bg-slate-900 text-white mb-24 overflow-hidden">
           <div className="container mx-auto px-4 md:px-6">
-            <div className="text-center max-w-3xl mx-auto mb-16">
-              <h2 className="text-3xl font-bold text-slate-900 mb-6">Our Core Values</h2>
-              <p className="text-slate-600">These principles guide everything we do, from the way we greet you at the door to the precision of our clinical work.</p>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-              {[
-                { icon: Shield, title: "Integrity", desc: "We only recommend treatments that are truly necessary for your health." },
-                { icon: Heart, title: "Compassion", desc: "We treat every patient with the same care we'd give our own family." },
-                { icon: Award, title: "Excellence", desc: "We never stop learning and investing in the best technology." },
-                { icon: Users, title: "Community", desc: "We're proud to serve our local community and give back." }
-              ].map((value, i) => (
-                <div key={i} className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center">
-                  <div className="w-14 h-14 rounded-2xl bg-teal-50 text-teal-600 flex items-center justify-center mx-auto mb-6">
-                    <value.icon size={28} />
-                  </div>
-                  <h4 className="text-xl font-bold text-slate-900 mb-3">{value.title}</h4>
-                  <p className="text-slate-600">{value.desc}</p>
+            <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+              <div className="max-w-2xl">
+                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-500/10 text-teal-400 text-sm font-bold mb-4 border border-teal-500/20">
+                  <Camera size={16} />
+                  <span>Our Environment</span>
                 </div>
+                <h2 className="text-3xl md:text-5xl font-bold mb-6">A Space Designed for <span className="text-teal-400">Your Comfort</span></h2>
+                <p className="text-slate-400 text-lg">Take a virtual tour of our state-of-the-art facility where technology meets tranquility.</p>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
+              {gallery.map((img, i) => (
+                <motion.div
+                  key={i}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: i * 0.1 }}
+                  className="relative aspect-square rounded-3xl overflow-hidden group"
+                >
+                  <img src={img} alt="Clinic" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                  <div className="absolute inset-0 bg-teal-600/20 opacity-0 group-hover:opacity-100 transition-opacity" />
+                </motion.div>
               ))}
             </div>
           </div>
