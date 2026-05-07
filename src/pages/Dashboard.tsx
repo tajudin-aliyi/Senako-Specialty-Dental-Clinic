@@ -7,17 +7,17 @@ import {
   Users, 
   Calendar as CalendarIcon, 
   Settings, 
-  LogOut, 
-  Search, 
-  Bell,
+  LogOut,
   CheckCircle2,
   Clock,
-  XCircle,
-  MoreVertical
+  MoreVertical,
+  Search,   // ← added
+  Bell      // ← added
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
+import ClinicLogo from '@/components/ui/ClinicLogo';
 
 const Dashboard = () => {
   const appointments = [
@@ -31,9 +31,9 @@ const Dashboard = () => {
     <div className="min-h-screen bg-slate-50 flex">
       {/* Sidebar */}
       <aside className="w-64 bg-slate-900 text-white hidden lg:flex flex-col p-6">
-        <div className="flex items-center gap-2 mb-12">
-          <div className="w-8 h-8 bg-teal-500 rounded-lg flex items-center justify-center text-white font-bold">L</div>
-          <span className="font-bold text-xl">Lumina Admin</span>
+        <div className="flex items-center gap-3 mb-12">
+          <ClinicLogo />
+          <span className="font-bold text-xl text-white">Senako Admin</span>
         </div>
 
         <nav className="space-y-2 flex-1">
@@ -59,7 +59,7 @@ const Dashboard = () => {
         </button>
       </aside>
 
-      {/* Main Content */}
+      {/* Main Content (unchanged) */}
       <main className="flex-1 p-8">
         <header className="flex items-center justify-between mb-10">
           <div>
@@ -81,7 +81,7 @@ const Dashboard = () => {
           </div>
         </header>
 
-        {/* Stats Grid */}
+        {/* Stats Grid (unchanged) */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
           {[
             { label: "Total Appointments", value: "128", icon: CalendarIcon, color: "text-blue-600", bg: "bg-blue-50" },
@@ -104,7 +104,7 @@ const Dashboard = () => {
           ))}
         </div>
 
-        {/* Appointments Table */}
+        {/* Appointments Table (unchanged) */}
         <div className="bg-white rounded-3xl border border-slate-100 shadow-sm overflow-hidden">
           <div className="p-6 border-b border-slate-50 flex items-center justify-between">
             <h3 className="font-bold text-slate-900">Recent Appointments</h3>

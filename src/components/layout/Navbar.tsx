@@ -8,10 +8,8 @@ import {
   X,
   Phone,
   Calendar,
-  Search as SearchIcon,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import ClinicLogo from "@/components/ui/ClinicLogo";
 
 const navLinks = [
@@ -57,7 +55,7 @@ const Navbar = () => {
           </Link>
         </div>
 
-        {/* Desktop navigation */}
+        {/* Desktop Navigation */}
         <div className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
             <Link
@@ -73,57 +71,57 @@ const Navbar = () => {
               {link.name}
             </Link>
           ))}
-
-          {/* Mobile menu toggle (hidden on desktop) */}
-          <button
-            className="md:hidden p-2 text-slate-600"
-            onClick={() => setIsOpen(!isOpen)}
-          >
-            {isOpen ? <X size={28} /> : <Menu size={28} />}
-          </button>
         </div>
 
-        {/* Mobile navigation panel */}
-        {isOpen && (
-          <div className="md:hidden absolute top-full left-0 right-0 bg-white border-b border-slate-100 shadow-xl animate-in slide-in-from-top duration-300">
-            <div className="flex flex-col p-6 gap-4">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.path}
-                  to={link.path}
-                  className={cn(
-                    "text-lg font-medium py-2 border-b border-slate-50",
-                    location.pathname === link.path
-                      ? "text-teal-600"
-                      : "text-slate-600",
-                  )}
-                  onClick={() => setIsOpen(false)}
-                >
-                  {link.name}
-                </Link>
-              ))}
+        {/* Mobile Menu Toggle */}
+        <button
+          className="md:hidden p-2 text-slate-600"
+          onClick={() => setIsOpen(!isOpen)}
+        >
+          {isOpen ? <X size={28} /> : <Menu size={28} />}
+        </button>
+      </div>
 
-              <div className="pt-4 flex flex-col gap-4">
-                <a
-                  href="tel:0935207720"
-                  className="flex items-center gap-3 text-slate-600 font-semibold"
-                >
-                  <Phone size={20} className="text-teal-600" />
-                  0935207720
-                </a>
-                <Button
-                  asChild
-                  className="bg-teal-600 hover:bg-teal-700 text-white w-full rounded-xl py-6 text-lg"
-                >
-                  <Link to="/booking" onClick={() => setIsOpen(false)}>
-                    <Calendar size={18} /> Book Appointment
-                  </Link>
-                </Button>
-              </div>
+      {/* Mobile Navigation Panel */}
+      {isOpen && (
+        <div className="md:hidden absolute top-full left-0 right-0 bg-white border-b border-slate-100 shadow-xl animate-in slide-in-from-top duration-300">
+          <div className="flex flex-col p-6 gap-4">
+            {navLinks.map((link) => (
+              <Link
+                key={link.path}
+                to={link.path}
+                className={cn(
+                  "text-lg font-medium py-2 border-b border-slate-50",
+                  location.pathname === link.path
+                    ? "text-teal-600"
+                    : "text-slate-600",
+                )}
+                onClick={() => setIsOpen(false)}
+              >
+                {link.name}
+              </Link>
+            ))}
+
+            <div className="pt-4 flex flex-col gap-4">
+              <a
+                href="tel:0935207720"
+                className="flex items-center gap-3 text-slate-600 font-semibold"
+              >
+                <Phone size={20} className="text-teal-600" />
+                0935207720
+              </a>
+              <Button
+                asChild
+                className="bg-teal-600 hover:bg-teal-700 text-white w-full rounded-xl py-6 text-lg"
+              >
+                <Link to="/booking" onClick={() => setIsOpen(false)}>
+                  <Calendar size={18} className="mr-2" /> Book Appointment
+                </Link>
+              </Button>
             </div>
           </div>
-        )}
-      </div>
+        </div>
+      )}
     </nav>
   );
 };
