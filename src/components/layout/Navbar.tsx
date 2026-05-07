@@ -44,7 +44,7 @@ const Navbar = () => {
             "font-bold text-xl tracking-tight transition-colors",
             isScrolled ? "text-slate-900" : "text-slate-900 md:text-slate-900"
           )}>
-            Senako<span className="text-teal-600">Dental</span>
+            Senako<span className="text-teal-600">Specialty Dental</span>
           </span>
         </Link>
 

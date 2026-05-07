@@ -18,7 +18,7 @@ const Footer = () => {
                 <span className="font-bold text-xl">S</span>
               </div>
               <span className="font-bold text-xl tracking-tight text-white">
-                Senako<span className="text-teal-500">Dental</span>
+                Senako<span className="text-teal-500">Specialty Dental</span>
               </span>
             </Link>
             <p className="text-slate-400 leading-relaxed">
