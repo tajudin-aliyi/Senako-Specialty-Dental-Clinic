@@ -1,1 +1,1 @@
-import { User } from 'lucide-react';
+export default Contact;
