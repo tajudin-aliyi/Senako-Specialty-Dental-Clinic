@@ -12,6 +12,7 @@ import Testimonials from '@/components/home/Testimonials';
 import AppointmentCTA from '@/components/home/AppointmentCTA';
 import SmileAssessment from '@/components/home/SmileAssessment';
 import BlogPreview from '@/components/home/BlogPreview';
+import NewsletterSignup from '@/components/home/NewsletterSignup';
 import FloatingWhatsApp from '@/components/ui/FloatingWhatsApp';
 import { MapPin, Clock, Phone } from 'lucide-react';
 
@@ -66,6 +67,7 @@ const Index = () => {
         </section>
 
         <BlogPreview />
+        <NewsletterSignup />
         <AppointmentCTA />
 
         {/* Location Section */}
