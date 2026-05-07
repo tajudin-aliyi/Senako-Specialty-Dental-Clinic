@@ -16,7 +16,7 @@ const VideoShowcase = () => {
       id: 1,
       title: "Senako Clinic Tour",
       description: "Walk through our Addis Ababa specialty dental clinic, see our modern equipment and welcoming patient spaces",
-      url: "https://dyad-media://media/cozy-eagle-drift/.dyad/media/026d724cb169811634d15a162f6d9e9f.mp4",
+      url: "/src/assets/videos/clinic-tour.mp4",
       thumbnail: "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=400",
       views: "1.2k",
       featured: true
