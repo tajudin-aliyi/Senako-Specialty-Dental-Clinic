@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Facebook, Instagram, Twitter, Linkedin, Mail, Phone, MapPin, Clock } from 'lucide-react';
+import { Facebook, Instagram, Mail, Phone, MapPin, Clock } from 'lucide-react';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -15,21 +15,25 @@ const Footer = () => {
           <div className="space-y-6">
             <Link to="/" className="flex items-center gap-2">
               <div className="w-10 h-10 bg-teal-500 rounded-xl flex items-center justify-center text-white">
-                <span className="font-bold text-xl">D</span>
+                <span className="font-bold text-xl">S</span>
               </div>
               <span className="font-bold text-xl tracking-tight text-white">
-                Lumina<span className="text-teal-500">Dental</span>
+                Senako<span className="text-teal-500">Dental</span>
               </span>
             </Link>
             <p className="text-slate-400 leading-relaxed">
-              Providing premium dental care with a focus on comfort, technology, and lasting results. Your smile is our masterpiece.
+              Senako Specialty Dental Clinic provides premium dental care in Addis Ababa with a focus on comfort, technology, and lasting results.
             </p>
             <div className="flex gap-4">
-              {[Facebook, Instagram, Twitter, Linkedin].map((Icon, i) => (
-                <a key={i} href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-teal-600 hover:text-white transition-all">
-                  <Icon size={18} />
-                </a>
-              ))}
+              <a href="https://www.facebook.com/100091350520548/about/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-teal-600 hover:text-white transition-all">
+                <Facebook size={18} />
+              </a>
+              <a href="https://www.instagram.com/senako_dental/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-teal-600 hover:text-white transition-all">
+                <Instagram size={18} />
+              </a>
+              <a href="mailto:senakodental@gmail.com" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-teal-600 hover:text-white transition-all">
+                <Mail size={18} />
+              </a>
             </div>
           </div>
 
@@ -72,15 +76,15 @@ const Footer = () => {
             <ul className="space-y-4">
               <li className="flex gap-3">
                 <MapPin className="text-teal-500 shrink-0" size={20} />
-                <span>123 Dental Plaza, Medical District, City 54321</span>
+                <span>Gabon St, Addis Ababa 6895, Ethiopia</span>
               </li>
               <li className="flex gap-3">
                 <Phone className="text-teal-500 shrink-0" size={20} />
-                <span>(123) 456-7890</span>
+                <span>0935207720</span>
               </li>
               <li className="flex gap-3">
                 <Mail className="text-teal-500 shrink-0" size={20} />
-                <span>hello@luminadental.com</span>
+                <span>senakodental@gmail.com</span>
               </li>
               <li className="flex gap-3">
                 <Clock className="text-teal-500 shrink-0" size={20} />
@@ -94,7 +98,7 @@ const Footer = () => {
         </div>
 
         <div className="pt-10 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
-          <p>© {currentYear} Lumina Dental Clinic. All rights reserved.</p>
+          <p>© {currentYear} Senako Specialty Dental Clinic. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
             <a href="#" className="hover:text-white transition-colors">Terms of Service</a>

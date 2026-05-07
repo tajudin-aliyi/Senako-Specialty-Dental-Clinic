@@ -4,7 +4,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { Link } from 'react-router-dom';
-import { Calendar, MessageCircle, ShieldCheck, Star } from 'lucide-react';
+import { Calendar, MessageCircle, ShieldCheck, Star, Phone } from 'lucide-react';
 
 const Hero = () => {
   return (
@@ -28,7 +28,7 @@ const Hero = () => {
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-50 text-teal-700 text-sm font-bold mb-6 border border-teal-100"
           >
             <ShieldCheck size={16} />
-            <span>Trusted by 5,000+ Happy Patients</span>
+            <span>Trusted Specialty Dental Care in Addis Ababa</span>
           </motion.div>
 
           <motion.h1
@@ -37,8 +37,8 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-5xl md:text-7xl font-bold text-slate-900 leading-[1.1] mb-6"
           >
-            Modern Dental Care <br />
-            <span className="text-teal-600">You Can Trust</span>
+            Senako Specialty <br />
+            <span className="text-teal-600">Dental Clinic</span>
           </motion.h1>
 
           <motion.p
@@ -47,7 +47,7 @@ const Hero = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-xl text-slate-600 mb-10 leading-relaxed max-w-2xl"
           >
-            Experience pain-free treatments with world-class technology and a team that truly cares about your comfort. We don't just fix teeth; we create confident smiles.
+            Experience world-class dental treatments with modern technology and a team of specialists dedicated to your smile's health and beauty.
           </motion.p>
 
           <motion.div
@@ -63,9 +63,9 @@ const Hero = () => {
               </Link>
             </Button>
             <Button asChild variant="outline" size="lg" className="rounded-full px-8 py-7 text-lg border-slate-200 hover:bg-slate-50 group">
-              <a href="https://wa.me/1234567890" className="flex items-center gap-2">
-                <MessageCircle size={20} className="text-green-500 group-hover:scale-110 transition-transform" />
-                Chat on WhatsApp
+              <a href="tel:0935207720" className="flex items-center gap-2">
+                <Phone size={20} className="text-teal-600 group-hover:scale-110 transition-transform" />
+                Call 0935207720
               </a>
             </Button>
           </motion.div>
@@ -90,7 +90,7 @@ const Hero = () => {
               <div className="flex text-yellow-400 mb-1">
                 {[1, 2, 3, 4, 5].map((i) => <Star key={i} size={16} fill="currentColor" />)}
               </div>
-              <p className="text-sm font-bold text-slate-900">4.9/5 Rating from Google Reviews</p>
+              <p className="text-sm font-bold text-slate-900">Top Rated Specialty Clinic in Addis Ababa</p>
             </div>
           </motion.div>
         </div>

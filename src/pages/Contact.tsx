@@ -43,24 +43,26 @@ const Contact = () => {
                   <Phone size={24} />
                 </div>
                 <h4 className="font-bold text-slate-900 mb-2">Call Us</h4>
-                <p className="text-slate-600 mb-1">Main: (123) 456-7890</p>
-                <p className="text-slate-600">Emergency: (123) 999-0000</p>
+                <p className="text-slate-600 mb-1">Main: 0935207720</p>
+                <p className="text-slate-600">Specialty Care: 0935207720</p>
               </div>
               <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100">
                 <div className="w-12 h-12 rounded-2xl bg-white shadow-sm flex items-center justify-center text-teal-600 mb-6">
                   <Mail size={24} />
                 </div>
                 <h4 className="font-bold text-slate-900 mb-2">Email Us</h4>
-                <p className="text-slate-600 mb-1">hello@luminadental.com</p>
-                <p className="text-slate-600">support@luminadental.com</p>
+                <p className="text-slate-600 mb-1">senakodental@gmail.com</p>
               </div>
               <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100">
                 <div className="w-12 h-12 rounded-2xl bg-white shadow-sm flex items-center justify-center text-green-500 mb-6">
                   <MessageSquare size={24} />
                 </div>
-                <h4 className="font-bold text-slate-900 mb-2">WhatsApp</h4>
-                <p className="text-slate-600 mb-4">Instant chat for quick inquiries and booking.</p>
-                <a href="https://wa.me/1234567890" className="text-teal-600 font-bold hover:underline">Chat Now</a>
+                <h4 className="font-bold text-slate-900 mb-2">Social Media</h4>
+                <p className="text-slate-600 mb-4">Follow us for updates and dental tips.</p>
+                <div className="flex gap-4">
+                  <a href="https://www.instagram.com/senako_dental/" target="_blank" rel="noopener noreferrer" className="text-teal-600 font-bold hover:underline">Instagram</a>
+                  <a href="https://www.facebook.com/100091350520548/about/" target="_blank" rel="noopener noreferrer" className="text-teal-600 font-bold hover:underline">Facebook</a>
+                </div>
               </div>
             </div>
 
@@ -71,17 +73,17 @@ const Contact = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <label className="text-sm font-medium text-slate-700">Full Name</label>
-                    <Input className="h-12 rounded-xl border-slate-200 focus:ring-teal-500" placeholder="John Doe" required />
+                    <Input className="h-12 rounded-xl border-slate-200 focus:ring-teal-500" placeholder="Your Name" required />
                   </div>
                   <div className="space-y-2">
                     <label className="text-sm font-medium text-slate-700">Email Address</label>
-                    <Input type="email" className="h-12 rounded-xl border-slate-200 focus:ring-teal-500" placeholder="john@example.com" required />
+                    <Input type="email" className="h-12 rounded-xl border-slate-200 focus:ring-teal-500" placeholder="your@email.com" required />
                   </div>
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <label className="text-sm font-medium text-slate-700">Phone Number</label>
-                    <Input className="h-12 rounded-xl border-slate-200 focus:ring-teal-500" placeholder="(123) 456-7890" required />
+                    <Input className="h-12 rounded-xl border-slate-200 focus:ring-teal-500" placeholder="0935207720" required />
                   </div>
                   <div className="space-y-2">
                     <label className="text-sm font-medium text-slate-700">Subject</label>
@@ -104,7 +106,7 @@ const Contact = () => {
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
             <div className="lg:col-span-2 h-[500px] rounded-[40px] overflow-hidden shadow-xl border border-slate-100">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019297165171!2d-122.4194155!3d37.7749295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb10ed6d9b5050c93!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1633000000000!5m2!1sen!2sus" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.553447165171!2d38.7636155!3d9.0109295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b85cef6c8f4459%3A0xb10ed6d9b5050c93!2sGabon%20St%2C%20Addis%20Ababa!5e0!3m2!1sen!2set!4v1633000000000!5m2!1sen!2set" 
                 width="100%" 
                 height="100%" 
                 style={{ border: 0 }} 
@@ -133,9 +135,9 @@ const Contact = () => {
               <div className="mt-10 p-6 bg-slate-800 rounded-2xl border border-slate-700">
                 <div className="flex items-center gap-3 mb-2">
                   <div className="w-2 h-2 rounded-full bg-teal-400 animate-pulse" />
-                  <span className="text-sm font-bold text-teal-400 uppercase tracking-wider">Emergency Service</span>
+                  <span className="text-sm font-bold text-teal-400 uppercase tracking-wider">Location</span>
                 </div>
-                <p className="text-sm text-slate-400">Available 24/7 for urgent dental trauma and severe pain.</p>
+                <p className="text-sm text-slate-400">Gabon St, Addis Ababa, Ethiopia</p>
               </div>
             </div>
           </div>

@@ -38,13 +38,13 @@ const Navbar = () => {
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2 group">
           <div className="w-10 h-10 bg-teal-600 rounded-xl flex items-center justify-center text-white shadow-lg shadow-teal-200 group-hover:scale-105 transition-transform">
-            <span className="font-bold text-xl">D</span>
+            <span className="font-bold text-xl">S</span>
           </div>
           <span className={cn(
             "font-bold text-xl tracking-tight transition-colors",
             isScrolled ? "text-slate-900" : "text-slate-900 md:text-slate-900"
           )}>
-            Lumina<span className="text-teal-600">Dental</span>
+            Senako<span className="text-teal-600">Dental</span>
           </span>
         </Link>
 
@@ -65,9 +65,9 @@ const Navbar = () => {
         </div>
 
         <div className="hidden md:flex items-center gap-4">
-          <a href="tel:+1234567890" className="flex items-center gap-2 text-slate-600 hover:text-teal-600 transition-colors mr-2">
+          <a href="tel:0935207720" className="flex items-center gap-2 text-slate-600 hover:text-teal-600 transition-colors mr-2">
             <Phone size={18} className="text-teal-600" />
-            <span className="text-sm font-semibold">(123) 456-7890</span>
+            <span className="text-sm font-semibold">0935207720</span>
           </a>
           <Button asChild className="bg-teal-600 hover:bg-teal-700 text-white rounded-full px-6 shadow-lg shadow-teal-100">
             <Link to="/booking" className="flex items-center gap-2">
@@ -104,9 +104,9 @@ const Navbar = () => {
               </Link>
             ))}
             <div className="pt-4 flex flex-col gap-4">
-              <a href="tel:+1234567890" className="flex items-center gap-3 text-slate-600 font-semibold">
+              <a href="tel:0935207720" className="flex items-center gap-3 text-slate-600 font-semibold">
                 <Phone size={20} className="text-teal-600" />
-                (123) 456-7890
+                0935207720
               </a>
               <Button asChild className="bg-teal-600 hover:bg-teal-700 text-white w-full rounded-xl py-6 text-lg">
                 <Link to="/booking" onClick={() => setIsOpen(false)}>Book Appointment</Link>
