@@ -36,7 +36,7 @@ const Booking = () => {
             </div>
             <h1 className="text-3xl font-bold text-slate-900 mb-4">Booking Confirmed!</h1>
             <p className="text-slate-600 text-lg mb-8">
-              Thank you for choosing Lumina Dental. We've received your request and will call you within 15 minutes to confirm your exact time slot.
+              Thank you for choosing Senako Specialty Dental Clinic. We've received your request and will call you within 15 minutes to confirm your exact time slot.
             </p>
             <div className="bg-slate-50 p-6 rounded-2xl mb-8 text-left">
               <p className="text-sm text-slate-500 uppercase font-bold mb-2 tracking-wider">What's Next?</p>
@@ -106,7 +106,7 @@ const Booking = () => {
                 <div className="p-6 bg-slate-800 rounded-2xl border border-slate-700">
                   <p className="text-xs text-slate-500 uppercase font-bold mb-2">Need Help?</p>
                   <p className="text-sm mb-4">Call our reception for immediate assistance.</p>
-                  <p className="text-teal-400 font-bold text-lg">(123) 456-7890</p>
+                  <p className="text-teal-400 font-bold text-lg">0935207720</p>
                 </div>
               </div>
 
@@ -130,7 +130,7 @@ const Booking = () => {
                         <label className="text-sm font-medium text-slate-700">Phone Number</label>
                         <div className="relative">
                           <Phone className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" size={18} />
-                          <Input className="pl-10 h-12 rounded-xl border-slate-200 focus:ring-teal-500" placeholder="(123) 456-7890" required />
+                          <Input className="pl-10 h-12 rounded-xl border-slate-200 focus:ring-teal-500" placeholder="0935207720" required />
                         </div>
                       </div>
                     </div>
