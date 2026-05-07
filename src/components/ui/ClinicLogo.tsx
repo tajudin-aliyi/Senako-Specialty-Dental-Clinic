@@ -1,1 +1,13 @@
-import React from 'react'; import { Image } from 'next/image'; const ClinicLogo = () => { return ( <Image src="/assets/images/clinic-logo.jpg" alt="Clinic Logo" width={120} height={60} className="rounded-full shadow-md" /> ); }; export default ClinicLogo;
+import React from "react";
+
+const ClinicLogo = () => {
+  return (
+    <img
+      src="/src/assets/images/clinic-logo.jpg"
+      alt="Senako Specialty Dental Clinic Logo"
+      className="h-10 w-auto object-contain"
+    />
+  );
+};
+
+export default ClinicLogo;
