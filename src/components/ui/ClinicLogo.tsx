@@ -1,0 +1,1 @@
+import React from 'react'; import { Image } from 'next/image'; const ClinicLogo = () => { return ( <Image src="/assets/images/clinic-logo.jpg" alt="Clinic Logo" width={120} height={60} className="rounded-full shadow-md" /> ); }; export default ClinicLogo;
