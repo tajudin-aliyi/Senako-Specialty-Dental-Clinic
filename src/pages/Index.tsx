@@ -5,6 +5,7 @@ import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import Hero from '@/components/home/Hero';
 import TrustIndicators from '@/components/home/TrustIndicators';
+import VideoShowcase from '@/components/home/VideoShowcase';
 import BeforeAfterShowcase from '@/components/home/BeforeAfterShowcase';
 import ServicesPreview from '@/components/home/ServicesPreview';
 import BeforeAfter from '@/components/home/BeforeAfter';
@@ -23,6 +24,7 @@ const Index = () => {
       <main>
         <Hero />
         <TrustIndicators />
+        <VideoShowcase />
         <BeforeAfterShowcase />
         <ServicesPreview />
         <BeforeAfter />
